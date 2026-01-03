@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Surpresa pra Minha Mulher</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- EFEITOS -->
+<div id="effects"></div>
+
+<!-- MENU FIXO -->
+<div class="menu">
+  <h2>💍💖 Surpresa pra Minha Mulher 💖💍</h2>
+</div>
+
+<!-- MÚSICA DO YOUTUBE (oculta, autoplay e loop) -->
+<iframe width="0" height="0"
+  src="https://www.youtube.com/embed/osPq9Yb8xm8?autoplay=1&loop=1&playlist=osPq9Yb8xm8&controls=0&mute=0"
+  title="Musica Romântica" frameborder="0" allow="autoplay" allowfullscreen>
+</iframe>
+
+<!-- INÍCIO -->
+<div class="container" id="start">
+  <h1>💍💖 Surpresa pra Minha Mulher 💖💍</h1>
+
+  <div class="characters">
+ <!--   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Hello_Kitty.svg/1024px-Hello_Kitty.svg.png" alt="Hello Kitty">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Kuromi.png" alt="Kuromi">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/My_Melody.png" alt="My Melody">-->
+  </div>
+
+  <p>
+    Tudo Começou no Roblox 🌪️<br>
+    Natural Disaster Survival.
+  </p>
+
+  <p id="counter"></p>
+
+  <button onclick="startQuiz()">Começar 💕</button>
+</div>
+
+<!-- QUIZ -->
+<div class="container quiz" id="quiz">
+  <div class="question" id="question"></div>
+  <div class="answers" id="answers"></div>
+</div>
+
+<!-- FINAL -->
+<div class="container final" id="final">
+  <h1 id="finalTitle">Para você, Amor da Minha Vida ❤️</h1>
+
+  <p id="megaText"></p>
+
+  <p id="suspense" class="hidden">
+    Isabelle…<br>
+    tenho uma Última Pergunta.
+  </p>
+
+  <div id="proposal" class="hidden">
+    <h1>💍 Aceita se Casar Comigo? 💍</h1>
+
+    <div class="buttons">
+      <button onclick="accept()">SIM 💖</button>
+      <button id="noBtn">NÃO 😏</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a4ba8, #f9c1d9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* MENU FIXO */
+.menu {
+  position: fixed;       /* Fica fixo no topo */
+  top: 0;                /* Na parte superior da tela */
+  left: 0;               /* Começa na esquerda */
+  width: 100%;           /* Ocupa toda a largura */
+  display: flex;         /* Flexbox para centralizar */
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center;   /* Centraliza verticalmente */
+  background: rgba(0,0,0,0.5); /* Fundo semitransparente */
+  padding: 10px 0;       /* Espaçamento em cima e baixo */
+  z-index: 1000;         /* Fica acima de tudo */
+  border-bottom: 2px solid #f9c1d9; /* opcional, só para estilo */
+}
+
+.menu h2 {
+  color: #fff;
+  font-size: 1.5em;
+  text-align: center;
+  margin: 0;
+  font-weight: 600;
+}
+
+.menu nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.menu nav a:hover {
+  color: #f9c1d9;
+}
+
+.container {
+  background: rgba(0,0,0,0.35);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 25px;
+  width: 90%;
+  max-width: 700px;
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+.characters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.characters img {
+  width: 60px;
+  animation: float 3s ease-in-out infinite;
+}
+
+button {
+  background: linear-gradient(135deg, #a17fe0, #f9c1d9);
+  border: none;
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-size: 1.1em;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  margin: 10px;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.quiz, .final {
+  display: none;
+}
+
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+  align-items: center;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+#megaText {
+  white-space: pre-line;
+  font-size: 1.05em;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+/* ANIMAÇÕES */
+#effects span {
+  position: fixed;
+  top: -10px;
+  font-size: 20px;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes float {
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: 1.6em; }
+}
